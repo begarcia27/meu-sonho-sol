@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Meu Sonho · Sol | Alojamento local em Cascais</title>
+<meta name="description" content="Apartamento luminoso com terraço amplo, a 15 minutos a pé das praias e do centro de Cascais.">
+<link rel="icon" href="f/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Geist:wght@300..700&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#F7F1E6;--areia:#EFE4D0;--marinho:#14304D;--mar:#2C6A8C;--ouro:#B8873F;--tinta:#1C2530;--suave:#5B6570}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Geist,system-ui,sans-serif;background:var(--creme);color:var(--tinta);font-size:clamp(15px,1.05vw,17px);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:Fraunces,Georgia,serif;font-weight:350;letter-spacing:-.01em}
+.it{font-style:italic;color:var(--ouro)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.rotulo{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ouro);font-weight:600}
+h2{font-family:Fraunces,Georgia,serif;font-weight:330;font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.05;letter-spacing:-.02em;margin:.4em 0 .45em}
+.pill{display:inline-flex;align-items:center;gap:.5em;padding:8px 20px;border-radius:999px;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-decoration:none;border:1px solid transparent;transition:transform .25s,background .25s,color .25s}
+.pill:hover{transform:translateY(-2px)}
+.pill.ouro{background:var(--ouro);color:#fff}
+.pill.marinho{background:var(--marinho);color:#fff}
+.pill.fantasma{border-color:currentColor}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 4vw;transition:background .4s,box-shadow .4s}
+nav.cheio{background:rgba(247,241,230,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(20,48,77,.08)}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;transition:color .4s}
+nav.cheio .marca{color:var(--marinho)}
+.marca img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.marca b{font-family:Fraunces,serif;font-weight:400;font-size:1.05rem;letter-spacing:.02em}
+.nav-dir{display:flex;align-items:center;gap:10px}
+.langs{display:flex;gap:2px;font-size:.72rem;font-weight:600}
+.langs button{background:none;border:0;color:#fff;opacity:.7;padding:6px 7px;cursor:pointer;font:inherit;letter-spacing:.08em;transition:opacity .2s,color .4s}
+nav.cheio .langs button{color:var(--marinho)}
+.langs button.on{opacity:1;text-decoration:underline;text-underline-offset:4px}
+
+/* hero: mergulho */
+.mergulho{height:330vh;position:relative;background:var(--marinho)}
+.palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.camada{position:absolute;inset:0;will-change:transform,clip-path}
+.camada img{width:100%;height:100%;object-fit:cover}
+.baia img{object-position:center 60%}
+.baia::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,42,.35),rgba(10,25,42,.1) 40%,rgba(10,25,42,.55))}
+.casa{clip-path:circle(0% at 50% 58%)}.casa img{object-position:28% center}
+.casa::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,42,.15),rgba(10,25,42,0) 45%,rgba(10,25,42,.6))}
+.anel{position:absolute;left:50%;top:58%;width:10px;height:10px;border:1.5px solid rgba(232,200,140,.9);border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;opacity:0}
+.titulo{position:absolute;left:0;right:0;text-align:center;color:#fff;padding:0 6vw;will-change:transform,opacity}
+.t1{top:22%}
+.t1 .rotulo{color:#F2D7A6}
+.t1 h1{font-family:Fraunces,serif;font-weight:300;font-size:clamp(2.6rem,8.5vw,7.2rem);line-height:.95;letter-spacing:-.03em;margin-top:.25em;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.t1 h1 i{color:#F2D7A6}
+.t2{bottom:12%;opacity:0}
+.t2 h1{font-family:Fraunces,serif;font-weight:300;font-size:clamp(2.4rem,7vw,6rem);line-height:1;letter-spacing:-.03em;text-shadow:0 2px 30px rgba(0,0,0,.3)}
+.t2 p{max-width:34em;margin:1em auto 1.4em;font-size:clamp(.95rem,1.4vw,1.1rem);text-shadow:0 1px 12px rgba(0,0,0,.4)}
+.desce{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:#fff;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px}
+.desce span{width:1px;height:38px;background:linear-gradient(#fff,transparent);animation:pinga 1.8s infinite}
+@keyframes pinga{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* factos */
+.factos{background:var(--marinho);color:#fff;padding:34px 0}
+.factos .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;text-align:center}
+.factos b{display:block;font-family:Fraunces,serif;font-weight:300;font-size:clamp(2rem,3.6vw,2.8rem);line-height:1;color:#F2D7A6}
+.factos small{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+
+/* sobre */
+.sec{padding:clamp(70px,11vw,140px) 0}
+.sobre .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,90px);align-items:center}
+.sobre p{color:var(--suave);max-width:33em;margin-bottom:1em}
+.lista{list-style:none;margin:1.6em 0 2em;display:grid;gap:.7em}
+.lista li{display:flex;gap:.8em;align-items:baseline;color:var(--tinta)}
+.lista li::before{content:"";width:18px;height:1px;background:var(--ouro);flex:none;transform:translateY(-4px)}
+.duo{position:relative;height:clamp(420px,52vw,640px)}
+.duo figure{position:absolute;overflow:hidden;border-radius:18px;box-shadow:0 30px 60px -30px rgba(20,48,77,.45)}
+.duo .a{inset:0 22% 8% 0}
+.duo .b{width:44%;height:52%;right:0;bottom:0;border:6px solid var(--creme)}
+.duo img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.duo.vis img{transform:scale(1)}
+
+/* letreiro */
+.letreiro{background:var(--areia);padding:clamp(60px,9vw,110px) 0;overflow:hidden}
+.letreiro .wrap{margin-bottom:34px}
+.fita{display:flex;gap:16px;width:max-content;will-change:transform}
+.fita+.fita{margin-top:16px}
+.fita figure{position:relative;height:clamp(200px,26vw,330px);flex:none;border-radius:14px;overflow:hidden}
+.fita img{height:100%;width:auto;object-fit:cover}
+.fita figcaption{position:absolute;left:12px;bottom:10px;color:#fff;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+
+/* terraço */
+.terraco{position:relative;color:#fff;background:var(--marinho);overflow:hidden}
+.terraco .foto{position:relative;height:clamp(520px,78vh,780px);clip-path:inset(12% 8% 12% 8% round 24px);transition:clip-path 1.4s cubic-bezier(.2,.7,.2,1)}
+.terraco.vis .foto{clip-path:inset(0 0 0 0 round 0)}
+.terraco .foto img{width:100%;height:100%;object-fit:cover}
+.terraco .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,32,52,.93),rgba(14,32,52,.7) 45%,rgba(14,32,52,.15) 75%,transparent)}
+.terraco .txt{position:absolute;inset:0;display:flex;align-items:center}
+.terraco .txt>div{max-width:30em}
+.terraco p{opacity:1;margin-bottom:1em;color:#EAF0F5}
+.terraco .rotulo{color:#F2D7A6}
+
+/* região */
+.regiao .topo{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.regiao .topo p{max-width:28em;color:var(--suave)}
+.cartoes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cartao{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:#ddd}
+.cartao img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.cartao:hover img{transform:scale(1.06)}
+.cartao::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,25,42,.82))}
+.cartao div{position:absolute;left:20px;right:20px;bottom:18px;color:#fff;z-index:2}
+.cartao h3{font-family:Fraunces,serif;font-weight:350;font-size:1.5rem;line-height:1.1}
+.cartao span{font-size:.78rem;letter-spacing:.08em;color:#F2D7A6}
+.panorama{margin-top:18px;border-radius:18px;overflow:hidden;position:relative;height:clamp(180px,22vw,300px)}
+.panorama img{width:115%;max-width:none;height:100%;object-fit:cover;will-change:transform}
+.panorama div{position:absolute;left:24px;bottom:18px;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+.panorama h3{font-family:Fraunces,serif;font-weight:350;font-size:1.6rem}
+
+/* unidades */
+.unidades{background:var(--areia)}
+.unid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.unid div{border:1px solid rgba(20,48,77,.16);border-radius:16px;padding:26px 20px;background:var(--creme)}
+.unid div.sol{background:var(--marinho);color:#fff;border-color:var(--marinho)}
+.unid b{font-family:Fraunces,serif;font-weight:350;font-size:1.7rem;display:block}
+.unid small{font-size:.8rem;color:var(--suave)}
+.unid .sol small{color:#F2D7A6}
+
+/* reserva */
+.reserva{background:var(--marinho);color:#fff;text-align:center}
+.reserva p{max-width:34em;margin:0 auto 1.8em;color:#DCE6EE}
+.reserva .rotulo{color:#F2D7A6}
+.botoes{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.nota{margin-top:22px;font-size:.85rem;color:#F2D7A6}
+.mapa{margin-top:60px;border-radius:18px;overflow:hidden;height:320px}
+.mapa iframe{width:100%;height:100%;border:0;filter:grayscale(.35) contrast(1.05)}
+
+footer{background:#0E2238;color:#9FB0C0;font-size:.76rem;padding:34px 0;line-height:1.7}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer p{max-width:46em}
+
+.sobe{transform:translateY(28px);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.sobe.vis{transform:none}
+
+@media (max-width:860px){
+  .factos .wrap{grid-template-columns:repeat(3,1fr);row-gap:26px}
+  .sobre .wrap{grid-template-columns:1fr}
+  .cartoes{grid-template-columns:1fr 1fr}
+  .cartoes .cartao:last-child{grid-column:span 2;aspect-ratio:16/10}
+  .unid{grid-template-columns:1fr 1fr}
+  .terraco .foto::after{background:linear-gradient(0deg,rgba(14,32,52,.9),rgba(14,32,52,.3) 70%,transparent)}
+  .terraco .txt{align-items:flex-end;padding-bottom:40px}
+  .marca b{display:none}
+}
+@media (max-width:480px){
+  .nav-dir .pill{display:none}
+  .cartoes{grid-template-columns:1fr}
+  .cartoes .cartao:last-child{grid-column:auto;aspect-ratio:4/5}
+}
+@media (prefers-reduced-motion:reduce){
+  .mergulho{height:auto}.palco{position:relative}.baia{display:none}.casa{clip-path:none}.t1{display:none}.t2{opacity:1}
+  .sobe,.duo img,.terraco .foto{transition:none;transform:none;clip-path:none}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a class="marca" href="#topo"><img src="f/logo.jpg" alt="Meu Sonho Cascais"><b>Meu Sonho · Sol</b></a>
+  <div class="nav-dir">
+    <div class="langs"><button data-l="pt" class="on">PT</button><button data-l="en">EN</button><button data-l="es">ES</button></div>
+    <a class="pill ouro" href="#reservar" data-i="nav_reservar">Reservar</a>
+  </div>
+</nav>
+
+<section class="mergulho" id="topo">
+  <div class="palco">
+    <div class="camada baia" id="baia"><img src="f/baia.jpg" alt="Baía de Cascais" fetchpriority="high"></div>
+    <div class="camada casa" id="casa"><img src="f/terraco.jpg" alt="Terraço do apartamento Sol"></div>
+    <div class="anel" id="anel"></div>
+    <div class="titulo t1" id="t1"><span class="rotulo" data-i="h_rot">Cascais · Portugal</span><h1 data-i="h_t1">Do mar de Cascais<br><i>até à sua porta</i></h1></div>
+    <div class="titulo t2" id="t2"><h1>Meu Sonho <i class="it" style="color:#F2D7A6">Sol</i></h1><p data-i="h_sub">Um apartamento luminoso com terraço amplo, numa vivenda tranquila a 15 minutos a pé das praias e do centro histórico.</p><a class="pill ouro" href="#reservar" data-i="h_cta">Ver disponibilidade</a></div>
+    <div class="desce" id="desce"><b data-i="desce">Deslize</b><span></span></div>
+  </div>
+</section>
+
+<section class="factos">
+  <div class="wrap">
+    <div><b data-n="4">4</b><small data-i="f_pes">pessoas</small></div>
+    <div><b data-n="1">1</b><small data-i="f_qua">quarto</small></div>
+    <div><b data-n="3">3</b><small data-i="f_cam">camas</small></div>
+    <div><b data-n="15">15</b><small data-i="f_min">min a pé da praia</small></div>
+    <div><b>5,0</b><small data-i="f_ava">avaliação dos hóspedes</small></div>
+  </div>
+</section>
+
+<section class="sec sobre">
+  <div class="wrap">
+    <div class="sobe">
+      <span class="rotulo" data-i="s_rot">O apartamento</span>
+      <h2 data-i="s_tit">Luz natural, <i class="it">sossego</i> e tudo à mão</h2>
+      <p data-i="s_p1">O Meu Sonho é um alojamento familiar com quatro apartamentos numa vivenda, cada um inspirado na costa. O Sol foi renovado em janeiro de 2026 e foi pensado para casais, famílias e estadias mais longas.</p>
+      <p data-i="s_p2">À porta tem autocarro, cafés, padaria, supermercado e restaurantes. A estação de comboio da linha Lisboa-Cascais fica a 15 minutos a pé.</p>
+      <ul class="lista">
+        <li data-i="l1">Cozinha totalmente equipada, com máquina de lavar loiça</li>
+        <li data-i="l2">Máquina de lavar roupa</li>
+        <li data-i="l3">Terraço amplo em frente ao apartamento</li>
+        <li data-i="l4">Espaço para trabalho remoto</li>
+      </ul>
+      <a class="pill marinho" href="#reservar" data-i="s_cta">Reservar o Sol</a>
+    </div>
+    <div class="duo" id="duo">
+      <figure class="a"><img src="f/quarto.jpg" alt="Quarto do apartamento Sol" loading="lazy"></figure>
+      <figure class="b"><img src="f/sala-luz.jpg" alt="Sala com luz natural" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="letreiro">
+  <div class="wrap sobe"><span class="rotulo" data-i="g_rot">Galeria</span><h2 data-i="g_tit">A casa <i class="it">e o mar</i> à volta</h2></div>
+  <div class="fita" id="fitaA">
+    <figure><img src="f/cozinha.jpg" alt="Cozinha" loading="lazy"><figcaption data-i="c_coz">Cozinha</figcaption></figure>
+    <figure><img src="f/rainha.jpg" alt="Praia da Rainha" loading="lazy"><figcaption>Praia da Rainha</figcaption></figure>
+    <figure><img src="f/sala.jpg" alt="Sala" loading="lazy"><figcaption data-i="c_sala">Sala</figcaption></figure>
+    <figure><img src="f/boca.jpg" alt="Boca do Inferno" loading="lazy"><figcaption>Boca do Inferno</figcaption></figure>
+    <figure><img src="f/patio.jpg" alt="Pátio" loading="lazy"><figcaption data-i="c_pat">Pátio</figcaption></figure>
+    <figure><img src="f/centro.jpg" alt="Centro histórico de Cascais" loading="lazy"><figcaption data-i="c_cen">Centro histórico</figcaption></figure>
+  </div>
+  <div class="fita" id="fitaB">
+    <figure><img src="f/rainha2.jpg" alt="Costa de Cascais" loading="lazy"><figcaption data-i="c_cos">Costa de Cascais</figcaption></figure>
+    <figure><img src="f/mesa.jpg" alt="Mesa de refeições" loading="lazy"><figcaption data-i="c_mesa">Refeições</figcaption></figure>
+    <figure><img src="f/baia.jpg" alt="Marina de Cascais" loading="lazy"><figcaption>Marina</figcaption></figure>
+    <figure><img src="f/detalhe.jpg" alt="Pormenor do terraço" loading="lazy"><figcaption data-i="c_cafe">Café no terraço</figcaption></figure>
+    <figure><img src="f/terraco.jpg" alt="Terraço" loading="lazy"><figcaption data-i="c_ter">Terraço</figcaption></figure>
+    <figure><img src="f/quarto.jpg" alt="Quarto" loading="lazy"><figcaption data-i="c_qua">Quarto</figcaption></figure>
+  </div>
+</section>
+
+<section class="terraco" id="terraco">
+  <div class="foto"><img src="f/terraco2.jpg" alt="Terraço com parque infantil" loading="lazy"></div>
+  <div class="txt"><div class="wrap"><div>
+    <span class="rotulo" data-i="t_rot">Para famílias</span>
+    <h2 data-i="t_tit">Um terraço onde os <i style="color:#F2D7A6">dias abrandam</i></h2>
+    <p data-i="t_p">Café ao sol, conversa ao fim da tarde e espaço para as crianças brincarem, com parque infantil e trampolim no jardim da vivenda.</p>
+  </div></div></div>
+</section>
+
+<section class="sec regiao">
+  <div class="wrap">
+    <div class="topo sobe">
+      <div><span class="rotulo" data-i="r_rot">A região</span><h2 data-i="r_tit">Cascais <i class="it">a pé</i></h2></div>
+      <p data-i="r_p">Praias da Conceição e da Rainha, o centro histórico e o comboio para Lisboa ficam a cerca de 15 minutos a pé. O Guincho e Sintra estão a poucos minutos de carro.</p>
+    </div>
+    <div class="cartoes">
+      <div class="cartao sobe"><img src="f/rainha.jpg" alt="Praia da Rainha" loading="lazy"><div><span data-i="k1s">15 min a pé</span><h3>Praia da Rainha</h3></div></div>
+      <div class="cartao sobe"><img src="f/centro.jpg" alt="Centro histórico de Cascais" loading="lazy"><div><span data-i="k2s">15 min a pé</span><h3 data-i="k2t">Centro histórico</h3></div></div>
+      <div class="cartao sobe"><img src="f/boca.jpg" alt="Boca do Inferno" loading="lazy"><div><span data-i="k3s">Falésias junto ao mar</span><h3>Boca do Inferno</h3></div></div>
+    </div>
+    <div class="panorama sobe" id="pano"><img src="f/guincho.jpg" alt="Praia do Guincho" loading="lazy"><div><span class="rotulo" style="color:#F2D7A6" data-i="k4s">De carro</span><h3>Praia do Guincho</h3></div></div>
+  </div>
+</section>
+
+<section class="sec unidades">
+  <div class="wrap sobe">
+    <span class="rotulo" data-i="u_rot">Meu Sonho Cascais</span>
+    <h2 data-i="u_tit">Quatro apartamentos, <i class="it">quatro nomes da costa</i></h2>
+    <div class="unid">
+      <div><b>Brisa</b><small data-i="u_o">Pergunte pela disponibilidade</small></div>
+      <div><b>Mar</b><small data-i="u_o2">Pergunte pela disponibilidade</small></div>
+      <div><b>Praia</b><small data-i="u_o3">Pergunte pela disponibilidade</small></div>
+      <div class="sol"><b>Sol</b><small data-i="u_sol">Está a ver este</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec reserva" id="reservar">
+  <div class="wrap sobe">
+    <span class="rotulo" data-i="v_rot">Reservar</span>
+    <h2 data-i="v_tit">A sua estadia em <i style="color:#F2D7A6">Cascais</i> começa aqui</h2>
+    <p data-i="v_p">Veja datas e preços no anúncio ou fale connosco diretamente por WhatsApp. Respondemos antes e durante a estadia.</p>
+    <div class="botoes">
+      <a class="pill ouro" id="bAirbnb" href="https://www.airbnb.pt/rooms/1605294149894643162" target="_blank" rel="noopener" data-i="v_b1">Ver datas e preços</a>
+      <a class="pill fantasma" id="bWa" href="#" target="_blank" rel="noopener" data-i="v_b2">Falar por WhatsApp</a>
+    </div>
+    <div class="nota" data-i="v_nota">5,0 em 5 · Favorito dos hóspedes</div>
+    <div class="mapa"><iframe loading="lazy" title="mapa" src="https://maps.google.com/maps?q=Parque%20Urbano%20do%20Outeiro%20dos%20Cucos%2C%20Cascais&z=14&output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p data-i="rod">Demonstração criada pela 27LAB para o Meu Sonho Cascais. Fotografias do apartamento: anúncio público do alojamento. Fotografias da região: Wikimedia Commons, pedrik (CC BY 2.0), Alexmar983 (CC BY-SA 4.0), Dguendel (CC BY 4.0), Jakub Hałun (CC BY 4.0), Metro Centric (CC BY 2.0), Alvesgaspar (CC BY-SA 3.0). Página não indexada.</p>
+    <p>Meu Sonho Cascais · Alojamento local</p>
+  </div>
+</footer>
+
+<script>
+var WA="351931945010";
+var TX={
+pt:{nav_reservar:"Reservar",h_rot:"Cascais · Portugal",h_t1:"Do mar de Cascais<br><i>até à sua porta</i>",h_sub:"Um apartamento luminoso com terraço amplo, numa vivenda tranquila a 15 minutos a pé das praias e do centro histórico.",h_cta:"Ver disponibilidade",desce:"Deslize",f_pes:"pessoas",f_qua:"quarto",f_cam:"camas",f_min:"min a pé da praia",f_ava:"avaliação dos hóspedes",s_rot:"O apartamento",s_tit:"Luz natural, <i class='it'>sossego</i> e tudo à mão",s_p1:"O Meu Sonho é um alojamento familiar com quatro apartamentos numa vivenda, cada um inspirado na costa. O Sol foi renovado em janeiro de 2026 e foi pensado para casais, famílias e estadias mais longas.",s_p2:"À porta tem autocarro, cafés, padaria, supermercado e restaurantes. A estação de comboio da linha Lisboa-Cascais fica a 15 minutos a pé.",l1:"Cozinha totalmente equipada, com máquina de lavar loiça",l2:"Máquina de lavar roupa",l3:"Terraço amplo em frente ao apartamento",l4:"Espaço para trabalho remoto",s_cta:"Reservar o Sol",g_rot:"Galeria",g_tit:"A casa <i class='it'>e o mar</i> à volta",c_coz:"Cozinha",c_sala:"Sala",c_pat:"Pátio",c_cen:"Centro histórico",c_cos:"Costa de Cascais",c_mesa:"Refeições",c_cafe:"Café no terraço",c_ter:"Terraço",c_qua:"Quarto",t_rot:"Para famílias",t_tit:"Um terraço onde os <i style='color:#F2D7A6'>dias abrandam</i>",t_p:"Café ao sol, conversa ao fim da tarde e espaço para as crianças brincarem, com parque infantil e trampolim no jardim da vivenda.",r_rot:"A região",r_tit:"Cascais <i class='it'>a pé</i>",r_p:"Praias da Conceição e da Rainha, o centro histórico e o comboio para Lisboa ficam a cerca de 15 minutos a pé. O Guincho e Sintra estão a poucos minutos de carro.",k1s:"15 min a pé",k2s:"15 min a pé",k2t:"Centro histórico",k3s:"Falésias junto ao mar",k4s:"De carro",u_rot:"Meu Sonho Cascais",u_tit:"Quatro apartamentos, <i class='it'>quatro nomes da costa</i>",u_o:"Pergunte pela disponibilidade",u_o2:"Pergunte pela disponibilidade",u_o3:"Pergunte pela disponibilidade",u_sol:"Está a ver este",v_rot:"Reservar",v_tit:"A sua estadia em <i style='color:#F2D7A6'>Cascais</i> começa aqui",v_p:"Veja datas e preços no anúncio ou fale connosco diretamente por WhatsApp. Respondemos antes e durante a estadia.",v_b1:"Ver datas e preços",v_b2:"Falar por WhatsApp",v_nota:"5,0 em 5 · Favorito dos hóspedes",rod:"Demonstração criada pela 27LAB para o Meu Sonho Cascais. Fotografias do apartamento: anúncio público do alojamento. Fotografias da região: Wikimedia Commons, pedrik (CC BY 2.0), Alexmar983 (CC BY-SA 4.0), Dguendel (CC BY 4.0), Jakub Hałun (CC BY 4.0), Metro Centric (CC BY 2.0), Alvesgaspar (CC BY-SA 3.0). Página não indexada."},
+en:{nav_reservar:"Book",h_rot:"Cascais · Portugal",h_t1:"From the Cascais sea<br><i>to your door</i>",h_sub:"A bright apartment with a wide terrace, in a quiet villa a 15 minute walk from the beaches and the old town.",h_cta:"Check availability",desce:"Scroll",f_pes:"guests",f_qua:"bedroom",f_cam:"beds",f_min:"min walk to the beach",f_ava:"guest rating",s_rot:"The apartment",s_tit:"Natural light, <i class='it'>calm</i> and everything close by",s_p1:"Meu Sonho is a family run guesthouse with four apartments in one villa, each inspired by the coast. Sol was renovated in January 2026 and suits couples, families and longer stays.",s_p2:"Buses, cafés, a bakery, a supermarket and restaurants are right outside. The Lisbon to Cascais train station is a 15 minute walk away.",l1:"Fully equipped kitchen with dishwasher",l2:"Washing machine",l3:"Wide terrace in front of the apartment",l4:"Space for remote work",s_cta:"Book Sol",g_rot:"Gallery",g_tit:"The home <i class='it'>and the sea</i> around it",c_coz:"Kitchen",c_sala:"Living room",c_pat:"Patio",c_cen:"Old town",c_cos:"Cascais coast",c_mesa:"Dining",c_cafe:"Coffee on the terrace",c_ter:"Terrace",c_qua:"Bedroom",t_rot:"For families",t_tit:"A terrace where <i style='color:#F2D7A6'>days slow down</i>",t_p:"Coffee in the sun, long evening talks and room for children to play, with a playground and trampoline in the villa garden.",r_rot:"The area",r_tit:"Cascais <i class='it'>on foot</i>",r_p:"Conceição and Rainha beaches, the old town and the train to Lisbon are about a 15 minute walk away. Guincho and Sintra are a short drive.",k1s:"15 min walk",k2s:"15 min walk",k2t:"Old town",k3s:"Sea cliffs",k4s:"By car",u_rot:"Meu Sonho Cascais",u_tit:"Four apartments, <i class='it'>four names from the coast</i>",u_o:"Ask about availability",u_o2:"Ask about availability",u_o3:"Ask about availability",u_sol:"You are here",v_rot:"Book",v_tit:"Your stay in <i style='color:#F2D7A6'>Cascais</i> starts here",v_p:"See dates and prices on the listing or talk to us directly on WhatsApp. We help before and during your stay.",v_b1:"See dates and prices",v_b2:"Chat on WhatsApp",v_nota:"5.0 out of 5 · Guest favourite",rod:"Demo built by 27LAB for Meu Sonho Cascais. Apartment photos: the property's public listing. Area photos: Wikimedia Commons, pedrik (CC BY 2.0), Alexmar983 (CC BY-SA 4.0), Dguendel (CC BY 4.0), Jakub Hałun (CC BY 4.0), Metro Centric (CC BY 2.0), Alvesgaspar (CC BY-SA 3.0). Not indexed."},
+es:{nav_reservar:"Reservar",h_rot:"Cascais · Portugal",h_t1:"Del mar de Cascais<br><i>hasta su puerta</i>",h_sub:"Un apartamento luminoso con terraza amplia, en una villa tranquila a 15 minutos a pie de las playas y del casco histórico.",h_cta:"Ver disponibilidad",desce:"Deslice",f_pes:"personas",f_qua:"dormitorio",f_cam:"camas",f_min:"min a pie de la playa",f_ava:"valoración de huéspedes",s_rot:"El apartamento",s_tit:"Luz natural, <i class='it'>calma</i> y todo cerca",s_p1:"Meu Sonho es un alojamiento familiar con cuatro apartamentos en una villa, cada uno inspirado en la costa. Sol se renovó en enero de 2026 y está pensado para parejas, familias y estancias largas.",s_p2:"En la puerta hay autobús, cafés, panadería, supermercado y restaurantes. La estación de tren Lisboa-Cascais está a 15 minutos a pie.",l1:"Cocina totalmente equipada con lavavajillas",l2:"Lavadora",l3:"Terraza amplia frente al apartamento",l4:"Espacio para teletrabajo",s_cta:"Reservar Sol",g_rot:"Galería",g_tit:"La casa <i class='it'>y el mar</i> alrededor",c_coz:"Cocina",c_sala:"Salón",c_pat:"Patio",c_cen:"Casco histórico",c_cos:"Costa de Cascais",c_mesa:"Comedor",c_cafe:"Café en la terraza",c_ter:"Terraza",c_qua:"Dormitorio",t_rot:"Para familias",t_tit:"Una terraza donde <i style='color:#F2D7A6'>los días van despacio</i>",t_p:"Café al sol, charlas al atardecer y espacio para que los niños jueguen, con parque infantil y cama elástica en el jardín de la villa.",r_rot:"La zona",r_tit:"Cascais <i class='it'>a pie</i>",r_p:"Las playas de Conceição y Rainha, el casco histórico y el tren a Lisboa están a unos 15 minutos a pie. Guincho y Sintra, a pocos minutos en coche.",k1s:"15 min a pie",k2s:"15 min a pie",k2t:"Casco histórico",k3s:"Acantilados junto al mar",k4s:"En coche",u_rot:"Meu Sonho Cascais",u_tit:"Cuatro apartamentos, <i class='it'>cuatro nombres de la costa</i>",u_o:"Consulte disponibilidad",u_o2:"Consulte disponibilidad",u_o3:"Consulte disponibilidad",u_sol:"Está viendo este",v_rot:"Reservar",v_tit:"Su estancia en <i style='color:#F2D7A6'>Cascais</i> empieza aquí",v_p:"Vea fechas y precios en el anuncio o hable con nosotros directamente por WhatsApp. Ayudamos antes y durante la estancia.",v_b1:"Ver fechas y precios",v_b2:"Hablar por WhatsApp",v_nota:"5,0 de 5 · Favorito de los huéspedes",rod:"Demostración creada por 27LAB para Meu Sonho Cascais. Fotos del apartamento: anuncio público del alojamiento. Fotos de la zona: Wikimedia Commons, pedrik (CC BY 2.0), Alexmar983 (CC BY-SA 4.0), Dguendel (CC BY 4.0), Jakub Hałun (CC BY 4.0), Metro Centric (CC BY 2.0), Alvesgaspar (CC BY-SA 3.0). Página no indexada."}};
+function lingua(l){
+  document.documentElement.lang={pt:"pt-PT",en:"en",es:"es"}[l];
+  document.querySelectorAll("[data-i]").forEach(function(e){var v=TX[l][e.dataset.i];if(v!=null)e.innerHTML=v});
+  document.querySelectorAll(".langs button").forEach(function(b){b.classList.toggle("on",b.dataset.l===l)});
+  document.getElementById("bWa").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Olá! Vi o site do Meu Sonho Sol e gostava de saber a disponibilidade.");
+}
+document.querySelectorAll(".langs button").forEach(function(b){b.onclick=function(){lingua(b.dataset.l)}});
+lingua("pt");
+
+var nav=document.getElementById("nav"),mer=document.querySelector(".mergulho"),baia=document.getElementById("baia"),casa=document.getElementById("casa"),anel=document.getElementById("anel"),t1=document.getElementById("t1"),t2=document.getElementById("t2"),desce=document.getElementById("desce"),fA=document.getElementById("fitaA"),fB=document.getElementById("fitaB"),pano=document.querySelector("#pano img");
+var calmo=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function cl(x){return x<0?0:x>1?1:x}
+function ease(x){return 1-Math.pow(1-x,3)}
+function quadro(){
+  var y=scrollY,vh=innerHeight;
+  nav.classList.toggle("cheio",y>mer.offsetHeight-vh-40);
+  if(!calmo){
+    var p=cl(y/(mer.offsetHeight-vh));
+    baia.style.transform="scale("+(1+p*.55)+")";
+    var x=cl((p-.15)/.7),a=x*x*(3-2*x),diag=Math.hypot(innerWidth,vh);
+    casa.style.clipPath="circle("+(a*diag*.62)+"px at 50% 58%)";
+    casa.style.transform="scale("+(1.25-a*.25)+")";
+    var d=a*diag*1.24;anel.style.width=anel.style.height=d+"px";anel.style.opacity=a>0&&a<.97?(1-a)*1.2:0;
+    var s=cl(p/.32);t1.style.transform="translateY("+(-s*60)+"px)";t1.style.opacity=1-s;
+    var q=cl((p-.62)/.25);t2.style.opacity=q;t2.style.transform="translateY("+((1-q)*30)+"px)";
+    desce.style.opacity=1-cl(p/.1);
+    var r=fA.parentNode.getBoundingClientRect(),k=(vh-r.top)/(vh+r.height);
+    fA.style.transform="translateX("+(-k*35)+"%)";fB.style.transform="translateX("+(-25+k*30)+"%)";
+    var rp=pano.parentNode.getBoundingClientRect(),kp=cl((vh-rp.top)/(vh+rp.height));pano.style.transform="translateX("+(-kp*13)+"%)";
+  }
+}
+addEventListener("scroll",function(){requestAnimationFrame(quadro)},{passive:true});
+addEventListener("resize",quadro);quadro();
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("vis");
+  e.target.querySelectorAll&&e.target.querySelectorAll("[data-n]").forEach(conta);io.unobserve(e.target)}})},{threshold:.18});
+document.querySelectorAll(".sobe,.duo,.terraco,.factos").forEach(function(e){io.observe(e)});
+function conta(el){var n=+el.dataset.n,t0=null;function f(t){t0=t0||t;var k=cl((t-t0)/1100);el.textContent=Math.round(ease(k)*n);if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+</script>
+</body>
+</html>
